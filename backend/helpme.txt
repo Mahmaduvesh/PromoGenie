@@ -1,0 +1,21 @@
+Install dependencies:
+
+npm install express mongoose dotenv bcryptjs jsonwebtoken cors body-parser
+npm install --save-dev nodemon
+
+
+express → server framework
+
+mongoose → MongoDB ODM
+
+dotenv → environment variables
+
+bcryptjs → password hashing
+
+jsonwebtoken → auth tokens
+
+cors → allow frontend requests
+
+body-parser → parse JSON payloads
+
+nodemon → auto-restart server in dev
